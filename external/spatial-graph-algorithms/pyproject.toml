@@ -1,0 +1,153 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatial_graph_algorithms"
+version = "0.1.2"
+description = "Unified toolkit for sequencing-based spatial microscopy graph analysis"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "David Fernandez Bonet", email = "davferdz@gmail.com"}
+]
+keywords = [
+    "spatial omics", "graph analysis", "spatial transcriptomics",
+    "network reconstruction", "slide-tags", "pixelgen", "proximity graph",
+    "node2vec", "umap", "mds",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "pandas>=1.3",
+    "networkx>=2.8",
+    "python-igraph>=0.10",
+    "scikit-learn>=1.0",
+    "matplotlib>=3.5",
+    "Pillow>=9.0",
+    "umap-learn>=0.5",
+    "pecanpy>=2.0",
+    "numba>=0.57",
+]
+
+[project.optional-dependencies]
+leiden = [
+    "leidenalg>=0.9",
+]
+gse = [
+    "annoy>=1.17",
+    "faiss-cpu>=1.7",
+    "pymetis>=2023.1",
+]
+docs = [
+    "mkdocs>=1.5",
+    "mkdocs-material>=9.0",
+    "mkdocstrings[python]>=0.24",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.4",
+    "pre-commit>=3.0",
+]
+bench = [
+    "asv>=0.6",
+    "virtualenv",
+]
+blender = []
+# pip install spatial_graph_algorithms[blender]
+# Requires Blender ≥ 3.6 as a standalone application: https://www.blender.org/download/
+# Or set BLENDER_PATH=/path/to/blender to point to an existing install.
+
+all = [
+    "leidenalg>=0.9",
+    "torch>=2.0",
+    "pymde>=0.1",
+    "pacmap>=0.7",
+    "annoy>=1.17",
+    "faiss-cpu>=1.7",
+    "pymetis>=2023.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/DavidFernandezBonet/spatial-graph-algorithms"
+Documentation = "https://davidfernandezbonet.github.io/spatial-graph-algorithms/"
+Repository = "https://github.com/DavidFernandezBonet/spatial-graph-algorithms"
+"Bug Tracker" = "https://github.com/DavidFernandezBonet/spatial-graph-algorithms/issues"
+
+[tool.setuptools]
+license-files = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.package-data]
+spatial_graph_algorithms = ["py.typed", "data/shapes/*.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+]
+
+[tool.coverage.run]
+source = ["spatial_graph_algorithms"]
+omit = [
+    "src/spatial_graph_algorithms/reconstruct/gse/*",
+]
+
+[tool.coverage.report]
+fail_under = 70
+show_missing = true
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+src = ["src"]
+exclude = [
+    "src/spatial_graph_algorithms/reconstruct/gse",
+]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "I",   # isort
+    "D",   # pydocstyle
+    "UP",  # pyupgrade
+]
+ignore = [
+    "D100",  # missing docstring in public module
+    "D104",  # missing docstring in public package
+    "D105",  # missing docstring in magic method
+    "D107",  # missing docstring in __init__
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D"]
+"examples/**" = ["D"]
+"src/spatial_graph_algorithms/reconstruct/strnd.py" = ["E402"]  # compat shims must precede pecanpy import
+"scripts/build_leaderboards.py" = ["E501"]  # long lines are inside the embedded HTML/JS template
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"

@@ -1,0 +1,77 @@
+Property,Value,Category
+soft_rgg_l,0.19183450572949773,
+soft_rgg_beta,1.0,
+soft_rgg_eta,2.0,
+soft_rgg_realized_edge_density,0.08891382765531063,
+mean_shortest_path,1.93804,Graph Property
+num_points,500,Graph Property
+num_edges,13865,Graph Property
+average_degree,55.46,Graph Property
+diameter,3.0,
+pct_pairs_d2,83.57915831663327,
+pct_pairs_d1,11.114228456913827,
+has_row_all_ones,False,
+pct_rows_all_ones,0.0,
+num_false_edges,2773,
+false_edge_ratio,0.2,
+char_FE_length_v1,0.300258333297761,
+char_FE_length_log_v2,2.493279118300866,
+GPTO_Psi,0.8832766671397932,
+GPTO_Psi_new,0.14663128362861877,
+GPTO_tau_net,2.822761215208533,
+ER_length,0.4155888840386649,
+ratio_ER_length_tau_net,0.14722778597054056,
+ratio_ER_length_mean_sp,0.21443772266757388,
+ratio_char_FE_length_v1_and_<l>,0.15492886281901355,
+ratio_char_FE_length_log_v2_and_<l>,1.2864951798212967,
+ratio_char_FE_length_v1_and_tau_net,0.10637043320562249,
+ratio_char_FE_length_log_v2_and_tau_net,0.8832766671397932,
+intended_false_edges_ratio,0.2,
+edge_density,0.11114228456913827,
+true_edge_density,0.08891382765531063,
+false_edge_density,0.022228456913827657,
+true_edges,11092,
+true_edge_deletion_ratio,0,
+proximity_mode,soft_rgg_with_false_edges=2773,Parameter
+dimension,2,Parameter
+edge_list_title,edge_list_N=500_dim=2_soft_rgg_with_false_edges=2773_k=300.csv,Parameter
+bipartiteness,False,Graph Property
+mds_stress,67858.42063615799,
+MDS_ground_truth_KNN,0.561999999999999,
+MDS_ground_truth_CPD,0.8837578724127867,
+MDS_gta_GTA_KNN,0.2116831978953728,
+MDS_gta_GTA_CPD,0.2173928024332099,
+kernel_cpd,0.6639817678820028,
+kernel_knn,0.5950666666666666,
+var_D,0.16804095840000005,
+entropy_D,0.5632353768076798,
+apl,1.93804,
+frac_1hop,0.11092,
+frac_2hop,0.83412,
+ratio_not_1hop_1hop,8.015506671474936,
+frac_not_1hop,0.88908,
+n_unique,4,
+lambda2_over_lambda1,0.975162576797996,
+rank90,18,
+gram_total_contribution_all_eigens,not computed,Gram Matrix
+distance_decay_quantile,not computed,Parameter
+ratio_slope_0_to_100_false_edges,not computed,Spatial Constant
+clustering_coefficient,not computed,Graph Property
+GTA_CPD,not computed,Reconstruction
+gram_last_spectral_gap,not computed,Gram Matrix
+gram_total_contribution,not computed,Gram Matrix
+gram_spectral_gap,not computed,Gram Matrix
+r2_slope_spatial_constant,not computed,Spatial Constant
+GTA_KNN,not computed,Reconstruction
+network_dim,not computed,Network Dimension
+network_dim_std,not computed,Network Dimension
+largeworldness,not computed,Graph Property
+CPD,not computed,Reconstruction
+slope_spatial_constant_false_edge_100,not computed,Spatial Constant
+r2_slope_spatial_constant_false_edge_100,not computed,Spatial Constant
+slope_spatial_constant,not computed,Spatial Constant
+KNN,not computed,Reconstruction
+elapsed_time,12.790483236312866,Performance
+false_edges_count,2773,Parameter
+point_mode,square,Parameter
+false_edges_ratio,0.25,Parameter

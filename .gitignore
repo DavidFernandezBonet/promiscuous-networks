@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+paper/out/
+# caches restored from paper/cache/ by paper/build_final.py
+runs/**/*.npz
+legacy_data/

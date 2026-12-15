@@ -1,0 +1,58 @@
+{
+  "title": "Code and data for: Proximity is not necessary for spatial reconstruction in sequencing-based microscopy",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Code, processed data and per-panel source data that regenerate every figure of the paper. <code>paper/build_final.py</code> rebuilds all main and supplementary figures (about 3 minutes) and checks them against the published files. Code under MIT, data and figures under CC BY 4.0. The Slide-tags mouse embryo network is redistributed from Dahlberg et al. 2025 (doi:10.5281/zenodo.17013448, CC BY 4.0). The library <code>spatial_graph_algorithms</code> is included at the commit used (0.1.2, bd7c371).</p>",
+  "creators": [
+    {
+      "name": "Fernandez Bonet, David",
+      "affiliation": "KTH Royal Institute of Technology; Science for Life Laboratory",
+      "orcid": "0000-0001-5402-6917"
+    },
+    {
+      "name": "Scarpati, Federico",
+      "affiliation": "Sorbonne Université, CNRS, LCQB"
+    },
+    {
+      "name": "Weigt, Martin",
+      "affiliation": "Sorbonne Université, CNRS, LCQB"
+    },
+    {
+      "name": "Hoffecker, Ian T.",
+      "affiliation": "KTH Royal Institute of Technology; Science for Life Laboratory",
+      "orcid": "0000-0001-6941-4576"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "sequencing-based microscopy",
+    "DNA microscopy",
+    "spatial networks",
+    "random geometric graphs",
+    "network embedding",
+    "Slide-tags",
+    "spatial transcriptomics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17013448",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1038/s41467-025-65295-w",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/s41586-023-06837-4",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/DavidFernandezBonet/spatial_graph_algorithms",
+      "relation": "requires",
+      "resource_type": "software"
+    }
+  ]
+}

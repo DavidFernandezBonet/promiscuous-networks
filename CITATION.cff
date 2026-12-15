@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "Code and data for: Proximity is not necessary for spatial reconstruction in sequencing-based microscopy"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-15"
+repository-code: "https://github.com/DavidFernandezBonet/promiscuous-networks"
+authors:
+  - family-names: Fernandez Bonet
+    given-names: David
+    orcid: "https://orcid.org/0000-0001-5402-6917"
+    affiliation: "Science for Life Laboratory; KTH Royal Institute of Technology"
+  - family-names: Scarpati
+    given-names: Federico
+    affiliation: "Sorbonne Université, CNRS, Institut de Biologie Paris-Seine, LCQB"
+  - family-names: Weigt
+    given-names: Martin
+    affiliation: "Sorbonne Université, CNRS, Institut de Biologie Paris-Seine, LCQB"
+  - family-names: Hoffecker
+    given-names: Ian T.
+    orcid: "https://orcid.org/0000-0001-6941-4576"
+    affiliation: "Science for Life Laboratory; KTH Royal Institute of Technology"
+# date-released: set to the day of the Zenodo release. Add the paper as preferred-citation once it has a DOI.
+references:
+  - type: software
+    title: spatial_graph_algorithms
+    authors:
+      - family-names: Fernandez Bonet
+        given-names: David
+    url: "https://github.com/DavidFernandezBonet/spatial_graph_algorithms"
+    version: "0.1.2 (commit bd7c371, included in external/spatial-graph-algorithms)"
+  - type: article
+    title: "Slide-tags enables single-nucleus barcoding for multimodal spatial genomics"
+    authors:
+      - family-names: Russell
+        given-names: Andrew J. T.
+    journal: Nature
+    volume: 625
+    year: 2024
+    doi: 10.1038/s41586-023-06837-4
+  - type: article
+    title: "Hidden network preserved in Slide-tags data allows reference-free spatial reconstruction"
+    authors:
+      - family-names: Dahlberg
+        given-names: Simon K.
+    journal: "Nature Communications"
+    volume: 16
+    year: 2025
+    doi: 10.1038/s41467-025-65295-w

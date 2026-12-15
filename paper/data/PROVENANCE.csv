@@ -1,0 +1,14 @@
+run_folder,files used by the final figures,produced by,command / notes
+runs/2026-10-12_e4_mixture_refit,mixture_stats_mouse.csv,scripts/e4_mixture_refit.py,two-component edge-length mixture fit on the Slide-tags mouse per threshold
+runs/2026-10-13_e5_rigour,results.jsonl,scripts/e5_rigour.py,simulation grid of Figs 2/4/5 (SPEC.md in the folder); ~20 h wall at <=100 jobs
+runs/2026-10-15_mouse,census/results.jsonl census/nodes_t6.npz census/nodes_t7.npz,scripts/mouse_census.py,~2 h
+runs/2026-10-15_mouse,twin_grid/results.jsonl,scripts/mouse_twin_grid.py,
+runs/2026-10-29_fig2_final,examples.csv examples.npz results.csv,scripts/fig2_final_compute.py,SPEC.md in the folder
+runs/2026-10-29_fig4_final,data/*.csv,scripts/fig4_scores_precompute.py,
+runs/2026-10-29_fig7,data/*.csv,scripts/fig7_slidetags_precompute.py,
+runs/2026-11-10_fig6_stories,critical.csv curves.csv nodes.csv,scripts/fig6_stories_sweep.py + fig6_stories_nodes.py + fig6_stories_analyse.py,README.md / SPEC.md in the folder
+runs/2026-11-13_fig6_revision,curves.csv map.csv needed.csv paired.csv results.csv examples/*.npz,scripts/fig6_rules_sweep.py + scripts/fig6_rules_analyse.py,FIG6_RULES_OUT=runs/2026-11-13_fig6_revision fig6_rules_sweep.py --ells round --nbeta 32 --x1-seeds 5
+runs/2026-11-25_sc_alternatives,eigs.csv.gz data/*_i20*.csv,scripts/fig4_sc_alternatives.py + scripts/fig4_sc20_example.py,
+runs/2026-11-25_vp_calibration,inject_more_t.csv vp_predictions.csv,runs/2026-11-25_vp_calibration/inject_more_t.py + score_vp.py,SPEC_vp.md in the folder
+runs/2026-11-27_supp_s2,data/quantitative_metrics_*.csv (soft RGG sweeps),earlier simulation pipeline of the authors (Spatial_Constant_Analysis; March 2026),simulated soft random geometric graphs; result tables copied unchanged with their sha256 in MANIFEST.tsv; the pipeline itself is not part of this repository
+runs/2026-11-27_supp_s3,data/sweep_sp*/quantitative_metrics_*.csv (false-edge sweeps),earlier simulation pipeline of the authors (Spatial_Constant_Analysis; March 2026),simulated graphs with false edges; result tables copied unchanged with their sha256 in MANIFEST.tsv; the pipeline itself is not part of this repository
