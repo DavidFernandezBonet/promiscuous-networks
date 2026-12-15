@@ -17,7 +17,7 @@ Inputs (all results files; nothing is recomputed except the closed-form v4 predi
   runs/2026-10-29_fig7/data/h_t1_hist.csv                h
   runs/2026-10-29_fig7/data/sweep_raw.csv                i, j
   runs/2026-10-29_fig7/data/alignment_t{1,8}.csv         k
-Legacy (git-ignored) sources are listed in paper/data/MANIFEST.csv with sha256.
+Inputs are listed in paper/data/final_inputs.csv with sha256.
 
 Outputs: runs/2026-10-29_fig7/fig7.{png,pdf} + fig7_slidetags_numbers.txt; paper/source_data/fig7_<panel>.csv (one per panel a-k).
   .venv/bin/python paper/figures/fig7_slidetags.py [--out DIR] [--source-data DIR] [--variant inject]   (paper/run_all.py passes both)

@@ -1,7 +1,7 @@
 """Precompute step for paper Fig 7 (Slide-tags mouse; May draft Fig 6). Writes small CSVs to
 runs/2026-10-29_fig7/data/ so that paper/figures/fig7_slidetags.py reads only results files.
 
-Inputs (git-ignored legacy bundles are listed in paper/data/MANIFEST.csv with sha256):
+Inputs (outputs of the authors' earlier pipeline, not included):
   - runs/2026-10-12_e4_mixture_refit/hist_mouse_{1..4}.npz   2-um-bin refit (audit F1): edges, n, q, p2
   - runs/2026-10-12_e4_mixture_refit/mixture_stats_mouse.csv  refit pi_true, sigma per threshold
   - external/spatial-graph-algorithms/data/experimental/mouse_embryo_bipartite/original_positions.csv

@@ -6,7 +6,7 @@
    (lines, scatter offsets and colour values, bands/violins as polygons, bars, heatmap cells, text labels).
    Panels are assigned by the bold panel letters the script draws (nearest letter above-left of each axes).
 3. Inputs: a Python audit hook records every file the script opens under the repo or external/;
-   the list goes to <out>/inputs_<script>.txt (used to build paper/data/MANIFEST.csv).
+   the list goes to <out>/inputs_<script>.txt (used to build paper/data/final_inputs.csv).
 
 Usage (normally via paper/run_all.py):
   .venv/bin/python paper/figures/_harness.py <script name, e.g. fig2> --out DIR [--source-data DIR]

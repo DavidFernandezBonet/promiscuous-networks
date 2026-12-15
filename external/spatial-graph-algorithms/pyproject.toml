@@ -82,10 +82,10 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/DavidFernandezBonet/spatial-graph-algorithms"
+Homepage = "https://github.com/DavidFernandezBonet/spatial_graph_algorithms"
 Documentation = "https://davidfernandezbonet.github.io/spatial-graph-algorithms/"
-Repository = "https://github.com/DavidFernandezBonet/spatial-graph-algorithms"
-"Bug Tracker" = "https://github.com/DavidFernandezBonet/spatial-graph-algorithms/issues"
+Repository = "https://github.com/DavidFernandezBonet/spatial_graph_algorithms"
+"Bug Tracker" = "https://github.com/DavidFernandezBonet/spatial_graph_algorithms/issues"
 
 [tool.setuptools]
 license-files = []

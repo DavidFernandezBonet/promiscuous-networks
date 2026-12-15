@@ -11,7 +11,7 @@ point-cloud column centres, row labels and range words on the schematic discs, p
 two-line panel-a header sits on the same baseline as the one-line ones; panel letters share x = 2 pt and sit on the
 first text line of their panel; the row arrows are redrawn at the disc centres.
 
-Input : paper/artwork/Fig_1_overview.pdf (copy of the May Overleaf export) (sha256 in paper/data/MANIFEST.csv)
+Input : paper/artwork/Fig_1_overview.pdf (copy of the May Overleaf export) (sha256 in paper/data/final_inputs.csv)
 Output: runs/2026-10-29_fig1_final/fig1.pdf (174 mm wide) and fig1.png (300 dpi)
   nice -n 19 .venv/bin/python paper/figures/fig1_overview.py [--layout 1a|1e|1f]   (1a -> runs/2026-11-17_fig_changes/fig1_1a.*, version 1-D;
   1e/1f -> runs/2026-11-25_fig_changes/fig1_1e.*, fig1_1f.*, versions 1-E/1-F, compact)

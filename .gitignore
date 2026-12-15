@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
+*.egg-info/
+.DS_Store
 .venv/
 paper/out/
 # caches restored from paper/cache/ by paper/build_final.py

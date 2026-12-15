@@ -1,6 +1,6 @@
 """Fig 6 story candidates in the style of David's May figures (boxed axes, inward ticks, connected-dot curves against
 edge density D on 0-1, KNN in orange / CPD in blue, plasma reconstructions, callout annotations).
-Plan: /home/node/.claude/plans/glowing-wandering-kay.md; data: runs/2026-11-10_fig6_stories (FINDINGS.md),
+Data: runs/2026-11-10_fig6_stories (FINDINGS.md),
 runs/2026-11-09_fig6_assumptions (E1), runs/2026-11-10_fig6_soft.
 
 Stories and candidates:
